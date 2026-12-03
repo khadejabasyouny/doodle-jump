@@ -254,7 +254,7 @@ class Player {
 
     }
 
-
+    
     // Detect landing on platforms
     checkLanding(platform) {
 
